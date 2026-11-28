@@ -1,0 +1,19 @@
+{
+  "name": "Pokémon: La Tormenta Suprema",
+  "short_name": "Tormenta Suprema",
+  "description": "Aventura móvil de Dapema22",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07152c",
+  "theme_color": "#07152c",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
