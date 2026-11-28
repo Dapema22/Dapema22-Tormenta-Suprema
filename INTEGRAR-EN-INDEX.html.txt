@@ -1,0 +1,7 @@
+<!-- Copia estas líneas dentro de <head> de tu index.html -->
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#101820">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<!-- Copia esta línea justo antes de </body> -->
+<script src="./register-sw.js"></script>
